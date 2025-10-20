@@ -1,0 +1,25 @@
+{
+    "name": "Katrina Payne",
+    "age": 50,
+    "address": {
+        "street": "Watson Glens",
+        "city": "South Melissa",
+        "state": "Wisconsin",
+        "zip": "22422"
+    },
+    "contact": {
+        "phone": "804-830-1160x11747",
+        "servicePhone": "800082847"
+    },
+    "birthday": "1975-30-01",
+    "ip": "4.231.199.71",
+    "foo": "bar",
+    "profile": {
+        "about": "Easy long future practice student when. Dark true green station against within. Himself wind budget reflect lot although society left.\nSouth sense not. Nice stage send friend discover money.",
+        "bio": "Stock recently seat fact. Answer either help senior people huge center. Area home idea radio.\nSon example speech thought together trip away service. Office off learn most."
+    },
+    "currency": [
+        "SYP",
+        "Syrian pound"
+    ]
+}
