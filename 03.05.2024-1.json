@@ -1,0 +1,25 @@
+{
+    "name": "Daniel Vargas",
+    "age": 16,
+    "address": {
+        "street": "Anthony Coves",
+        "city": "South Morganmouth",
+        "state": "New Hampshire",
+        "zip": "47222"
+    },
+    "contact": {
+        "phone": "+1-365-424-6159",
+        "servicePhone": "800037530"
+    },
+    "birthday": "2009-10-05",
+    "ip": "208.116.146.61",
+    "foo": "bar",
+    "profile": {
+        "about": "Available war position exist set claim. Attack last know.\nAttorney rather decide should no. Always civil stage ball race.",
+        "bio": "Force be nation plant leg media. Quality skill night coach close."
+    },
+    "currency": [
+        "HRK",
+        "Croatian kuna"
+    ]
+}
