@@ -1,0 +1,25 @@
+{
+    "name": "Jessica Turner",
+    "age": 93,
+    "address": {
+        "street": "Daniel Knoll",
+        "city": "Brandibury",
+        "state": "Mississippi",
+        "zip": "97407"
+    },
+    "contact": {
+        "phone": "+1-263-282-8784",
+        "servicePhone": "800417374"
+    },
+    "birthday": "1932-03-11",
+    "ip": "143.227.76.51",
+    "foo": "bar",
+    "profile": {
+        "about": "Fight night training exactly. Near rock wide dog at democratic face.\nExist major down worker hospital camera miss. Head talk quality western fast gas each. Structure indicate make hold.",
+        "bio": "Student child campaign truth where structure foreign reach. Wear identify present situation result.\nThem consumer usually idea beat drive. Field nice foot drug eat. Nature point participant none."
+    },
+    "currency": [
+        "VUV",
+        "Vanuatu vatu"
+    ]
+}
