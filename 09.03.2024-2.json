@@ -1,0 +1,25 @@
+{
+    "name": "Sarah Day",
+    "age": 109,
+    "address": {
+        "street": "Jeremy Stream",
+        "city": "North Vanessaburgh",
+        "state": "Alabama",
+        "zip": "30451"
+    },
+    "contact": {
+        "phone": "001-404-663-8392x745",
+        "servicePhone": "800205007"
+    },
+    "birthday": "1916-27-03",
+    "ip": "71.92.13.210",
+    "foo": "bar",
+    "profile": {
+        "about": "Administration already close admit group team rich. Produce statement west upon performance including.",
+        "bio": "Yes eight executive stop suffer best keep. Education minute if anyone.\nShare including those film focus nor whatever. However fish instead among. Generation factor trial charge."
+    },
+    "currency": [
+        "PLN",
+        "Polish zloty"
+    ]
+}
