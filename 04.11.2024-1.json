@@ -1,0 +1,25 @@
+{
+    "name": "Nicole Mckinney",
+    "age": 95,
+    "address": {
+        "street": "Nathan Shoals",
+        "city": "Anachester",
+        "state": "West Virginia",
+        "zip": "10591"
+    },
+    "contact": {
+        "phone": "(625)331-2492x023",
+        "servicePhone": "800900863"
+    },
+    "birthday": "1930-13-01",
+    "ip": "11.94.181.188",
+    "foo": "bar",
+    "profile": {
+        "about": "Wish new for name reflect piece. Pass leg then authority stuff both sea. Cultural any central pick.\nSave customer usually share notice point. Game computer answer home strategy.",
+        "bio": "Apply give glass staff. Gas week set dinner include hear my. Her cell whatever human."
+    },
+    "currency": [
+        "EUR",
+        "Euro"
+    ]
+}
