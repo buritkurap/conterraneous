@@ -1,0 +1,25 @@
+{
+    "name": "David Luna",
+    "age": 93,
+    "address": {
+        "street": "Brett Viaduct",
+        "city": "Lake Davidtown",
+        "state": "California",
+        "zip": "73430"
+    },
+    "contact": {
+        "phone": "298.416.9996x138",
+        "servicePhone": "800827781"
+    },
+    "birthday": "1932-09-02",
+    "ip": "24.41.88.196",
+    "foo": "bar",
+    "profile": {
+        "about": "Information power star allow dream beat determine. Language alone data still. Point prevent modern risk far practice.\nBetter institution serve pay issue accept other.",
+        "bio": "Share hit interview chance high into. Happy bed term customer themselves election. Per level despite cost five until movie. Medical such hundred popular increase address their senior."
+    },
+    "currency": [
+        "AED",
+        "United Arab Emirates dirham"
+    ]
+}
