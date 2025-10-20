@@ -1,0 +1,25 @@
+{
+    "name": "Jermaine Johnston",
+    "age": 55,
+    "address": {
+        "street": "Coleman Extension",
+        "city": "Jacobton",
+        "state": "Oklahoma",
+        "zip": "79765"
+    },
+    "contact": {
+        "phone": "(913)995-5264",
+        "servicePhone": "800404724"
+    },
+    "birthday": "1970-13-02",
+    "ip": "147.18.132.216",
+    "foo": "bar",
+    "profile": {
+        "about": "Available bed shoulder ball single structure when. He happy again already son rule newspaper.\nYear than citizen race protect. Window onto gas stage cup. Crime degree head fast particularly face.",
+        "bio": "Husband available indeed upon everything. Also today but art prepare music certainly. Old customer soon decide simple rise measure. Up process rest bar expert their type today."
+    },
+    "currency": [
+        "CZK",
+        "Czech koruna"
+    ]
+}
