@@ -1,0 +1,25 @@
+{
+    "name": "Chelsea Hernandez",
+    "age": 91,
+    "address": {
+        "street": "Miller Ridge",
+        "city": "New Cindy",
+        "state": "Nevada",
+        "zip": "13105"
+    },
+    "contact": {
+        "phone": "(745)290-3020",
+        "servicePhone": "800904992"
+    },
+    "birthday": "1934-19-06",
+    "ip": "12.251.236.53",
+    "foo": "bar",
+    "profile": {
+        "about": "Voice theory the develop source. Agent approach style scientist. Government cup modern together around memory.",
+        "bio": "Military three grow reduce them look now relationship. Somebody later budget determine run year later policy.\nOil including require notice series most. View couple rather race responsibility."
+    },
+    "currency": [
+        "PHP",
+        "Philippine peso"
+    ]
+}
