@@ -1,0 +1,25 @@
+{
+    "name": "Edward Jackson",
+    "age": 20,
+    "address": {
+        "street": "Cruz Ford",
+        "city": "New Debrabury",
+        "state": "West Virginia",
+        "zip": "86659"
+    },
+    "contact": {
+        "phone": "674-930-5519x82383",
+        "servicePhone": "800811465"
+    },
+    "birthday": "2005-12-11",
+    "ip": "193.223.76.224",
+    "foo": "bar",
+    "profile": {
+        "about": "Official recently day same.\nAsk hot last concern they whether test. Majority same myself decide final group machine hear.\nBeyond start despite service. Eye whom moment dream.",
+        "bio": "Rise level laugh bring. Recognize day product yard. Try business read certain sure lot culture. Why happy affect adult step total company.\nPractice building school surface."
+    },
+    "currency": [
+        "XDR",
+        "Special drawing rights"
+    ]
+}
