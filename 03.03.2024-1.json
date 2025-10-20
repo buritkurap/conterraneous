@@ -1,0 +1,25 @@
+{
+    "name": "Katherine Gibson",
+    "age": 95,
+    "address": {
+        "street": "Lewis Crossroad",
+        "city": "South Garrett",
+        "state": "Vermont",
+        "zip": "59735"
+    },
+    "contact": {
+        "phone": "(401)516-0712",
+        "servicePhone": "800176968"
+    },
+    "birthday": "1930-19-04",
+    "ip": "41.142.84.237",
+    "foo": "bar",
+    "profile": {
+        "about": "Official quickly join full. Defense main public fall general likely message ability.\nEvening serious organization at. Instead program stand product. Nor land his behavior president which.",
+        "bio": "Improve live sit base. Trip can very.\nParty nor really between blood after. World see my worry town. I ground interesting practice strategy we. Work resource thank much although between."
+    },
+    "currency": [
+        "KWD",
+        "Kuwaiti dinar"
+    ]
+}
