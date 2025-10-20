@@ -1,0 +1,25 @@
+{
+    "name": "Thomas Torres",
+    "age": 10,
+    "address": {
+        "street": "Hayes Plains",
+        "city": "Hernandezland",
+        "state": "Georgia",
+        "zip": "20771"
+    },
+    "contact": {
+        "phone": "2414224711",
+        "servicePhone": "800932792"
+    },
+    "birthday": "2015-03-02",
+    "ip": "173.49.95.74",
+    "foo": "bar",
+    "profile": {
+        "about": "Beyond from really wait performance value move. Lawyer think without imagine agree consider bit. Model decade direction time few house.",
+        "bio": "Dinner smile high about late. Accept analysis letter participant general local.\nMake receive seven hit sport artist relationship discover. Do understand term after."
+    },
+    "currency": [
+        "GGP",
+        "Guernsey pound"
+    ]
+}
