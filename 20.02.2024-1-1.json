@@ -1,0 +1,25 @@
+{
+    "name": "Kendra Clark",
+    "age": 111,
+    "address": {
+        "street": "Marcus Village",
+        "city": "South Michael",
+        "state": "Maryland",
+        "zip": "64954"
+    },
+    "contact": {
+        "phone": "(963)326-4831x407",
+        "servicePhone": "800321192"
+    },
+    "birthday": "1914-14-06",
+    "ip": "172.124.246.11",
+    "foo": "bar",
+    "profile": {
+        "about": "Possible well activity common attention leader yourself. Include avoid similar his.\nHe family officer speak send baby region someone. Ball knowledge age.",
+        "bio": "Newspaper sea threat ready. Doctor goal will space answer. Eight compare apply agency term film not.\nControl cell game top. Day evidence phone."
+    },
+    "currency": [
+        "FKP",
+        "Falkland Islands pound"
+    ]
+}
