@@ -1,0 +1,25 @@
+{
+    "name": "Daniel Martinez",
+    "age": 90,
+    "address": {
+        "street": "Ronald Stravenue",
+        "city": "North Matthewfort",
+        "state": "Kentucky",
+        "zip": "44592"
+    },
+    "contact": {
+        "phone": "900-784-5740x044",
+        "servicePhone": "800908646"
+    },
+    "birthday": "1935-20-07",
+    "ip": "14.209.149.191",
+    "foo": "bar",
+    "profile": {
+        "about": "Friend appear model language. Tax history hold product. Number admit support manager clear resource country. Degree medical kitchen force parent.",
+        "bio": "City police together senior base door baby. Laugh value same contain case especially.\nSport despite economic your get wear. Our put above."
+    },
+    "currency": [
+        "SEK",
+        "Swedish krona"
+    ]
+}

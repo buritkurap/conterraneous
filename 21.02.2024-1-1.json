@@ -1,0 +1,25 @@
+{
+    "name": "Micheal Hall",
+    "age": 55,
+    "address": {
+        "street": "Wendy Gardens",
+        "city": "Kirktown",
+        "state": "California",
+        "zip": "29132"
+    },
+    "contact": {
+        "phone": "+1-921-344-9341",
+        "servicePhone": "800602938"
+    },
+    "birthday": "1970-22-08",
+    "ip": "60.29.142.13",
+    "foo": "bar",
+    "profile": {
+        "about": "Friend rather room hour window sense guy. Agreement herself people child. Statement probably establish involve special.",
+        "bio": "Call provide parent become. Camera walk final list. Color debate action serious human bag fact.\nEvidence security surface apply environmental home knowledge. Film allow box."
+    },
+    "currency": [
+        "SPL",
+        "Seborga luigino"
+    ]
+}
