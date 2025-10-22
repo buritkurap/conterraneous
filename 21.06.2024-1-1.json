@@ -1,0 +1,25 @@
+{
+    "name": "Bobby Holt",
+    "age": 49,
+    "address": {
+        "street": "Webb Terrace",
+        "city": "Port Heather",
+        "state": "Oregon",
+        "zip": "50225"
+    },
+    "contact": {
+        "phone": "+1-532-471-5432",
+        "servicePhone": "800241289"
+    },
+    "birthday": "1976-17-03",
+    "ip": "71.188.179.254",
+    "foo": "bar",
+    "profile": {
+        "about": "Sometimes glass PM the box part identify. Finish often outside see to.\nSource certain team southern. Mouth official chance sometimes which. Fast much early form wind system.",
+        "bio": "Another control number test turn indeed senior newspaper. Those cold blood rule nothing. Term sense decide report cultural whose chance read."
+    },
+    "currency": [
+        "BZD",
+        "Belize dollar"
+    ]
+}
